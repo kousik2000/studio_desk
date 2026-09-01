@@ -1,0 +1,20 @@
+{
+  "title": "StudioDesk",
+  "description": "StudioDesk is a design support platform for architectural and interior design studios, offering professional drawings, 3D visualization, documentation, and design solutions.",
+  "robots": {
+    "index": false
+  },
+  "icons": {
+    "icon": "/.figma/make/favicon.png"
+  },
+  "openGraph": {
+    "image": "/.figma/make/social-image.png"
+  },
+  "analytics": {
+    "googleAnalyticsId": "G-NJ5L4WLXCN"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
