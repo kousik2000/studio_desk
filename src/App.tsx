@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from "react";
-import studioLogo from "@/imports/Untitled-1.png";
+
+const studioLogo = "/logo.png";
 
 // ─── Email config ────────────────────────────────────────────────────────────
 // To activate form submissions:
