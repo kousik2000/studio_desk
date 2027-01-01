@@ -76,7 +76,7 @@ function Hero() {
         </div>
       </div>
       <figure className="relative grid aspect-[1600/1600] min-w-0 place-items-center overflow-hidden bg-[#e4d7cb]">
-        {!imageFailed ? <img src="public/landing_page_image.png" width={1600} height={893} onError={() => setImageFailed(true)} fetchPriority="high" alt="Architectural render of a three-storey home with terracotta panels and a gated entry" className="absolute inset-0 size-full object-contain" /> : <span className="p-4 text-center text-caption text-[#574e47]">Image unavailable</span>}
+        {!imageFailed ? <img src={`${import.meta.env.BASE_URL}landing_page_image.png`} width={1600} height={893} onError={() => setImageFailed(true)} fetchPriority="high" alt="Architectural render of a three-storey home with terracotta panels and a gated entry" className="absolute inset-0 size-full object-contain" /> : <span className="p-4 text-center text-caption text-[#574e47]">Image unavailable</span>}
       </figure>
     </div>
     <div className="bg-[#242424] text-[#f8f4ef]">
