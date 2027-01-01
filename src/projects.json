@@ -1,0 +1,890 @@
+[
+  {
+    "slug": "jowel",
+    "title": "Jowel County Residence",
+    "category": "Residential",
+    "details": "Vijayawada  /  1,780 sq ft  /  2025  /  Design and execution",
+    "description": "The marble media wall anchors the living room. Muted rose accents link the bedroom wall panels and kitchen cabinetry.",
+    "cover": "jowel/01-render.jpg",
+    "images": [
+      {
+        "src": "jowel/01-render.jpg",
+        "caption": "Living room",
+        "type": "Render",
+        "alt": "Jowel County Residence - Living room, render 1"
+      },
+      {
+        "src": "jowel/02-site-photo.jpg",
+        "caption": "Living room",
+        "type": "Site photo",
+        "alt": "Jowel County Residence - Living room, site photo 2"
+      },
+      {
+        "src": "jowel/03-render.jpg",
+        "caption": "Dining room",
+        "type": "Render",
+        "alt": "Jowel County Residence - Dining room, render 3"
+      },
+      {
+        "src": "jowel/04-site-photo.jpg",
+        "caption": "Dining room",
+        "type": "Site photo",
+        "alt": "Jowel County Residence - Dining room, site photo 4"
+      },
+      {
+        "src": "jowel/05-render.jpg",
+        "caption": "Kitchen",
+        "type": "Render",
+        "alt": "Jowel County Residence - Kitchen, render 5"
+      },
+      {
+        "src": "jowel/06-site-photo.jpg",
+        "caption": "Kitchen",
+        "type": "Site photo",
+        "alt": "Jowel County Residence - Kitchen, site photo 6"
+      },
+      {
+        "src": "jowel/07-site-photo.jpg",
+        "caption": "Kitchen",
+        "type": "Site photo",
+        "alt": "Jowel County Residence - Kitchen, site photo 7"
+      },
+      {
+        "src": "jowel/08-render.jpg",
+        "caption": "Bedroom 1",
+        "type": "Render",
+        "alt": "Jowel County Residence - Bedroom 1, render 8"
+      },
+      {
+        "src": "jowel/09-site-photo.jpg",
+        "caption": "Bedroom 1",
+        "type": "Site photo",
+        "alt": "Jowel County Residence - Bedroom 1, site photo 9"
+      },
+      {
+        "src": "jowel/10-site-photo.jpg",
+        "caption": "Bedroom 1",
+        "type": "Site photo",
+        "alt": "Jowel County Residence - Bedroom 1, site photo 10"
+      },
+      {
+        "src": "jowel/11-render.jpg",
+        "caption": "Bedroom 2",
+        "type": "Render",
+        "alt": "Jowel County Residence - Bedroom 2, render 11"
+      },
+      {
+        "src": "jowel/12-site-photo.jpg",
+        "caption": "Bedroom 2",
+        "type": "Site photo",
+        "alt": "Jowel County Residence - Bedroom 2, site photo 12"
+      },
+      {
+        "src": "jowel/13-site-photo.jpg",
+        "caption": "Bedroom 2",
+        "type": "Site photo",
+        "alt": "Jowel County Residence - Bedroom 2, site photo 13"
+      },
+      {
+        "src": "jowel/14-render.jpg",
+        "caption": "Bedroom 3",
+        "type": "Render",
+        "alt": "Jowel County Residence - Bedroom 3, render 14"
+      },
+      {
+        "src": "jowel/15-site-photo.jpg",
+        "caption": "Bedroom 3",
+        "type": "Site photo",
+        "alt": "Jowel County Residence - Bedroom 3, site photo 15"
+      },
+      {
+        "src": "jowel/16-site-photo.jpg",
+        "caption": "Bedroom 3",
+        "type": "Site photo",
+        "alt": "Jowel County Residence - Bedroom 3, site photo 16"
+      }
+    ]
+  },
+  {
+    "slug": "elite",
+    "title": "Elite Brundavan",
+    "category": "Architecture",
+    "details": "Vijayawada  /  13 acres  /  174 plots  /  2024  /  Elevations and 3D visualisation",
+    "description": "A tree-lined green sits at the heart of the development. Paths connect the lawns and shaded seating with the pool.",
+    "cover": "elite/01-render.jpg",
+    "images": [
+      {
+        "src": "elite/01-render.jpg",
+        "caption": "House elevation",
+        "type": "Render",
+        "alt": "Elite Brundavan - House elevation, render 1"
+      },
+      {
+        "src": "elite/02-site-photo.jpg",
+        "caption": "House exterior",
+        "type": "Site photo",
+        "alt": "Elite Brundavan - House exterior, site photo 2"
+      },
+      {
+        "src": "elite/03-render.jpg",
+        "caption": "Alternate elevation",
+        "type": "Render",
+        "alt": "Elite Brundavan - Alternate elevation, render 3"
+      },
+      {
+        "src": "elite/04-render.jpg",
+        "caption": "Development",
+        "type": "Render",
+        "alt": "Elite Brundavan - Development, render 4"
+      },
+      {
+        "src": "elite/05-render.jpg",
+        "caption": "Development",
+        "type": "Render",
+        "alt": "Elite Brundavan - Development, render 5"
+      },
+      {
+        "src": "elite/06-render.jpg",
+        "caption": "Shared amenities",
+        "type": "Render",
+        "alt": "Elite Brundavan - Shared amenities, render 6"
+      },
+      {
+        "src": "elite/07-render.jpg",
+        "caption": "Shared amenities",
+        "type": "Render",
+        "alt": "Elite Brundavan - Shared amenities, render 7"
+      },
+      {
+        "src": "elite/08-render.jpg",
+        "caption": "Shared amenities",
+        "type": "Render",
+        "alt": "Elite Brundavan - Shared amenities, render 8"
+      },
+      {
+        "src": "elite/09-render.jpg",
+        "caption": "Shared amenities",
+        "type": "Render",
+        "alt": "Elite Brundavan - Shared amenities, render 9"
+      },
+      {
+        "src": "elite/10-render.jpg",
+        "caption": "Shared amenities",
+        "type": "Render",
+        "alt": "Elite Brundavan - Shared amenities, render 10"
+      },
+      {
+        "src": "elite/11-render.jpg",
+        "caption": "Shared amenities",
+        "type": "Render",
+        "alt": "Elite Brundavan - Shared amenities, render 11"
+      },
+      {
+        "src": "elite/12-plan.jpg",
+        "caption": "Layout and floor plans",
+        "type": "Plan",
+        "alt": "Elite Brundavan - Layout and floor plans, plan 12"
+      },
+      {
+        "src": "elite/13-plan.jpg",
+        "caption": "Layout and floor plans",
+        "type": "Plan",
+        "alt": "Elite Brundavan - Layout and floor plans, plan 13"
+      },
+      {
+        "src": "elite/14-plan.jpg",
+        "caption": "Layout and floor plans",
+        "type": "Plan",
+        "alt": "Elite Brundavan - Layout and floor plans, plan 14"
+      }
+    ]
+  },
+  {
+    "slug": "ocha",
+    "title": "OCHA Café",
+    "category": "Hospitality",
+    "details": "Hyderabad  /  Interior design",
+    "description": "A black steel stair connects two dining levels. Timber overhead and warm lighting soften the exposed structure.",
+    "cover": "ocha/01-render.jpg",
+    "images": [
+      {
+        "src": "ocha/01-render.jpg",
+        "caption": "Dining hall",
+        "type": "Render",
+        "alt": "OCHA Café - Dining hall, render 1"
+      },
+      {
+        "src": "ocha/02-render.jpg",
+        "caption": "Dining hall",
+        "type": "Render",
+        "alt": "OCHA Café - Dining hall, render 2"
+      },
+      {
+        "src": "ocha/03-render.jpg",
+        "caption": "Dining hall",
+        "type": "Render",
+        "alt": "OCHA Café - Dining hall, render 3"
+      },
+      {
+        "src": "ocha/04-render.jpg",
+        "caption": "Dining hall",
+        "type": "Render",
+        "alt": "OCHA Café - Dining hall, render 4"
+      },
+      {
+        "src": "ocha/05-render.jpg",
+        "caption": "Staircase",
+        "type": "Render",
+        "alt": "OCHA Café - Staircase, render 5"
+      },
+      {
+        "src": "ocha/06-render.jpg",
+        "caption": "Mezzanine",
+        "type": "Render",
+        "alt": "OCHA Café - Mezzanine, render 6"
+      },
+      {
+        "src": "ocha/07-render.jpg",
+        "caption": "Mezzanine",
+        "type": "Render",
+        "alt": "OCHA Café - Mezzanine, render 7"
+      }
+    ]
+  },
+  {
+    "slug": "hema",
+    "title": "Hema Residence",
+    "category": "Residential",
+    "details": "Interior design",
+    "description": "The circular screen between the living and dining areas echoes the curves of the bedroom lighting and wall panels.",
+    "cover": "hema/05-render.jpg",
+    "images": [
+      {
+        "src": "hema/01-render.jpg",
+        "caption": "Bedroom",
+        "type": "Render",
+        "alt": "Hema Residence - Bedroom, render 1"
+      },
+      {
+        "src": "hema/02-render.jpg",
+        "caption": "Bedroom",
+        "type": "Render",
+        "alt": "Hema Residence - Bedroom, render 2"
+      },
+      {
+        "src": "hema/03-render.jpg",
+        "caption": "Bedroom",
+        "type": "Render",
+        "alt": "Hema Residence - Bedroom, render 3"
+      },
+      {
+        "src": "hema/04-render.jpg",
+        "caption": "Living room",
+        "type": "Render",
+        "alt": "Hema Residence - Living room, render 4"
+      },
+      {
+        "src": "hema/05-render.jpg",
+        "caption": "Living room",
+        "type": "Render",
+        "alt": "Hema Residence - Living room, render 5"
+      },
+      {
+        "src": "hema/06-render.jpg",
+        "caption": "Living room",
+        "type": "Render",
+        "alt": "Hema Residence - Living room, render 6"
+      },
+      {
+        "src": "hema/07-render.jpg",
+        "caption": "Living room",
+        "type": "Render",
+        "alt": "Hema Residence - Living room, render 7"
+      },
+      {
+        "src": "hema/08-render.jpg",
+        "caption": "Dining room",
+        "type": "Render",
+        "alt": "Hema Residence - Dining room, render 8"
+      },
+      {
+        "src": "hema/09-render.jpg",
+        "caption": "Dining room",
+        "type": "Render",
+        "alt": "Hema Residence - Dining room, render 9"
+      },
+      {
+        "src": "hema/10-render.jpg",
+        "caption": "Dining room",
+        "type": "Render",
+        "alt": "Hema Residence - Dining room, render 10"
+      },
+      {
+        "src": "hema/11-render.jpg",
+        "caption": "Dining room",
+        "type": "Render",
+        "alt": "Hema Residence - Dining room, render 11"
+      },
+      {
+        "src": "hema/12-render.jpg",
+        "caption": "Kitchen",
+        "type": "Render",
+        "alt": "Hema Residence - Kitchen, render 12"
+      },
+      {
+        "src": "hema/13-render.jpg",
+        "caption": "Kitchen",
+        "type": "Render",
+        "alt": "Hema Residence - Kitchen, render 13"
+      },
+      {
+        "src": "hema/14-render.jpg",
+        "caption": "Main bedroom",
+        "type": "Render",
+        "alt": "Hema Residence - Main bedroom, render 14"
+      },
+      {
+        "src": "hema/15-render.jpg",
+        "caption": "Main bedroom",
+        "type": "Render",
+        "alt": "Hema Residence - Main bedroom, render 15"
+      },
+      {
+        "src": "hema/16-render.jpg",
+        "caption": "Main bedroom",
+        "type": "Render",
+        "alt": "Hema Residence - Main bedroom, render 16"
+      },
+      {
+        "src": "hema/17-render.jpg",
+        "caption": "Second bedroom",
+        "type": "Render",
+        "alt": "Hema Residence - Second bedroom, render 17"
+      },
+      {
+        "src": "hema/18-render.jpg",
+        "caption": "Second bedroom",
+        "type": "Render",
+        "alt": "Hema Residence - Second bedroom, render 18"
+      },
+      {
+        "src": "hema/19-render.jpg",
+        "caption": "Second bedroom",
+        "type": "Render",
+        "alt": "Hema Residence - Second bedroom, render 19"
+      },
+      {
+        "src": "hema/20-render.jpg",
+        "caption": "Balconies",
+        "type": "Render",
+        "alt": "Hema Residence - Balconies, render 20"
+      },
+      {
+        "src": "hema/21-render.jpg",
+        "caption": "Balconies",
+        "type": "Render",
+        "alt": "Hema Residence - Balconies, render 21"
+      },
+      {
+        "src": "hema/22-plan.jpg",
+        "caption": "Apartment plan",
+        "type": "Plan",
+        "alt": "Hema Residence - Apartment plan, plan 22"
+      },
+      {
+        "src": "hema/23-plan.jpg",
+        "caption": "Apartment plan",
+        "type": "Plan",
+        "alt": "Hema Residence - Apartment plan, plan 23"
+      },
+      {
+        "src": "hema/24-plan.jpg",
+        "caption": "Apartment plan",
+        "type": "Plan",
+        "alt": "Hema Residence - Apartment plan, plan 24"
+      },
+      {
+        "src": "hema/25-plan.jpg",
+        "caption": "Apartment plan",
+        "type": "Plan",
+        "alt": "Hema Residence - Apartment plan, plan 25"
+      }
+    ]
+  },
+  {
+    "slug": "apartment",
+    "title": "Three-Bedroom Apartment",
+    "category": "Residential",
+    "details": "Interior design",
+    "description": "A timber screen separates the sofa from the entry. Pale cabinetry and warm lighting continue through the dining area and kitchen.",
+    "cover": "apartment/01-render.jpg",
+    "images": [
+      {
+        "src": "apartment/01-render.jpg",
+        "caption": "Living room",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Living room, render 1"
+      },
+      {
+        "src": "apartment/02-render.jpg",
+        "caption": "Living room",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Living room, render 2"
+      },
+      {
+        "src": "apartment/03-render.jpg",
+        "caption": "Living room",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Living room, render 3"
+      },
+      {
+        "src": "apartment/04-render.jpg",
+        "caption": "Prayer space",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Prayer space, render 4"
+      },
+      {
+        "src": "apartment/05-render.jpg",
+        "caption": "Prayer space",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Prayer space, render 5"
+      },
+      {
+        "src": "apartment/06-render.jpg",
+        "caption": "Dining room",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Dining room, render 6"
+      },
+      {
+        "src": "apartment/07-render.jpg",
+        "caption": "Dining room",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Dining room, render 7"
+      },
+      {
+        "src": "apartment/08-render.jpg",
+        "caption": "Kitchen",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Kitchen, render 8"
+      },
+      {
+        "src": "apartment/09-render.jpg",
+        "caption": "Kitchen",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Kitchen, render 9"
+      },
+      {
+        "src": "apartment/10-render.jpg",
+        "caption": "Kitchen",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Kitchen, render 10"
+      },
+      {
+        "src": "apartment/11-render.jpg",
+        "caption": "Kitchen",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Kitchen, render 11"
+      },
+      {
+        "src": "apartment/12-render.jpg",
+        "caption": "Kitchen",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Kitchen, render 12"
+      },
+      {
+        "src": "apartment/13-render.jpg",
+        "caption": "Main bedroom options",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Main bedroom options, render 13"
+      },
+      {
+        "src": "apartment/14-render.jpg",
+        "caption": "Main bedroom options",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Main bedroom options, render 14"
+      },
+      {
+        "src": "apartment/15-render.jpg",
+        "caption": "Bedroom 1",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Bedroom 1, render 15"
+      },
+      {
+        "src": "apartment/16-render.jpg",
+        "caption": "Bedroom 1",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Bedroom 1, render 16"
+      },
+      {
+        "src": "apartment/17-render.jpg",
+        "caption": "Bedroom 2",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Bedroom 2, render 17"
+      },
+      {
+        "src": "apartment/18-render.jpg",
+        "caption": "Bedroom 2",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Bedroom 2, render 18"
+      },
+      {
+        "src": "apartment/19-render.jpg",
+        "caption": "Bedroom 2",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Bedroom 2, render 19"
+      },
+      {
+        "src": "apartment/20-render.jpg",
+        "caption": "Bedroom 2",
+        "type": "Render",
+        "alt": "Three-Bedroom Apartment - Bedroom 2, render 20"
+      },
+      {
+        "src": "apartment/21-plan.jpg",
+        "caption": "Apartment plan",
+        "type": "Plan",
+        "alt": "Three-Bedroom Apartment - Apartment plan, plan 21"
+      },
+      {
+        "src": "apartment/22-plan.jpg",
+        "caption": "Apartment plan",
+        "type": "Plan",
+        "alt": "Three-Bedroom Apartment - Apartment plan, plan 22"
+      },
+      {
+        "src": "apartment/23-plan.jpg",
+        "caption": "Apartment plan",
+        "type": "Plan",
+        "alt": "Three-Bedroom Apartment - Apartment plan, plan 23"
+      },
+      {
+        "src": "apartment/24-plan.jpg",
+        "caption": "Apartment plan",
+        "type": "Plan",
+        "alt": "Three-Bedroom Apartment - Apartment plan, plan 24"
+      }
+    ]
+  },
+  {
+    "slug": "club",
+    "title": "Jowel County Clubhouse",
+    "category": "Community",
+    "details": "2025  /  Design proposal",
+    "description": "The yoga room uses pale timber and low seating. Dark ceilings and blue wall panels give the games room a different mood.",
+    "cover": "club/01-render.jpg",
+    "images": [
+      {
+        "src": "club/01-render.jpg",
+        "caption": "Yoga studio",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Yoga studio, render 1"
+      },
+      {
+        "src": "club/02-render.jpg",
+        "caption": "Yoga studio",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Yoga studio, render 2"
+      },
+      {
+        "src": "club/03-render.jpg",
+        "caption": "Yoga studio",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Yoga studio, render 3"
+      },
+      {
+        "src": "club/04-render.jpg",
+        "caption": "Yoga studio",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Yoga studio, render 4"
+      },
+      {
+        "src": "club/05-render.jpg",
+        "caption": "Yoga studio",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Yoga studio, render 5"
+      },
+      {
+        "src": "club/06-render.jpg",
+        "caption": "Yoga studio",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Yoga studio, render 6"
+      },
+      {
+        "src": "club/07-render.jpg",
+        "caption": "Gym",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Gym, render 7"
+      },
+      {
+        "src": "club/08-render.jpg",
+        "caption": "Gym",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Gym, render 8"
+      },
+      {
+        "src": "club/09-render.jpg",
+        "caption": "Gym",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Gym, render 9"
+      },
+      {
+        "src": "club/10-render.jpg",
+        "caption": "Gym",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Gym, render 10"
+      },
+      {
+        "src": "club/11-render.jpg",
+        "caption": "Gym",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Gym, render 11"
+      },
+      {
+        "src": "club/12-render.jpg",
+        "caption": "Indoor games",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Indoor games, render 12"
+      },
+      {
+        "src": "club/13-render.jpg",
+        "caption": "Indoor games",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Indoor games, render 13"
+      },
+      {
+        "src": "club/14-render.jpg",
+        "caption": "Indoor games",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Indoor games, render 14"
+      },
+      {
+        "src": "club/15-render.jpg",
+        "caption": "Indoor games",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Indoor games, render 15"
+      },
+      {
+        "src": "club/16-render.jpg",
+        "caption": "Indoor games",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Indoor games, render 16"
+      },
+      {
+        "src": "club/17-render.jpg",
+        "caption": "Indoor games",
+        "type": "Render",
+        "alt": "Jowel County Clubhouse - Indoor games, render 17"
+      }
+    ]
+  },
+  {
+    "slug": "ugra",
+    "title": "Ugra Narasimha Residence",
+    "category": "Residential",
+    "details": "2,400 sq ft  /  2024  /  Interior design",
+    "description": "Timber frames the dining room and the entry niche. A planted seating area at the entrance offers a quiet place to pause.",
+    "cover": "ugra/01-render.jpg",
+    "images": [
+      {
+        "src": "ugra/01-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 1"
+      },
+      {
+        "src": "ugra/02-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 2"
+      },
+      {
+        "src": "ugra/03-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 3"
+      },
+      {
+        "src": "ugra/04-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 4"
+      },
+      {
+        "src": "ugra/05-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 5"
+      },
+      {
+        "src": "ugra/06-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 6"
+      },
+      {
+        "src": "ugra/07-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 7"
+      },
+      {
+        "src": "ugra/08-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 8"
+      },
+      {
+        "src": "ugra/09-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 9"
+      },
+      {
+        "src": "ugra/10-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 10"
+      },
+      {
+        "src": "ugra/11-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 11"
+      },
+      {
+        "src": "ugra/12-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 12"
+      },
+      {
+        "src": "ugra/13-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 13"
+      },
+      {
+        "src": "ugra/14-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 14"
+      },
+      {
+        "src": "ugra/15-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 15"
+      },
+      {
+        "src": "ugra/16-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 16"
+      },
+      {
+        "src": "ugra/17-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 17"
+      },
+      {
+        "src": "ugra/18-render.jpg",
+        "caption": "Residence",
+        "type": "Render",
+        "alt": "Ugra Narasimha Residence - Residence, render 18"
+      }
+    ]
+  },
+  {
+    "slug": "office",
+    "title": "Office Interiors",
+    "category": "Workplace",
+    "details": "2025  /  Interior design",
+    "description": "A patterned screen frames the reception desk. Green desks and low planters bring colour into the open office.",
+    "cover": "office/01-render.jpg",
+    "images": [
+      {
+        "src": "office/01-render.jpg",
+        "caption": "Office",
+        "type": "Render",
+        "alt": "Office Interiors - Office, render 1"
+      },
+      {
+        "src": "office/02-render.jpg",
+        "caption": "Office",
+        "type": "Render",
+        "alt": "Office Interiors - Office, render 2"
+      },
+      {
+        "src": "office/03-render.jpg",
+        "caption": "Office",
+        "type": "Render",
+        "alt": "Office Interiors - Office, render 3"
+      },
+      {
+        "src": "office/04-render.jpg",
+        "caption": "Office",
+        "type": "Render",
+        "alt": "Office Interiors - Office, render 4"
+      },
+      {
+        "src": "office/05-render.jpg",
+        "caption": "Office",
+        "type": "Render",
+        "alt": "Office Interiors - Office, render 5"
+      },
+      {
+        "src": "office/06-render.jpg",
+        "caption": "Office",
+        "type": "Render",
+        "alt": "Office Interiors - Office, render 6"
+      }
+    ]
+  },
+  {
+    "slug": "vijayawada",
+    "title": "Vijayawada Café",
+    "category": "Hospitality",
+    "details": "Vijayawada  /  2025  /  Design proposal",
+    "description": "Light timber battens run across the ceiling. Rounded arches and woven wall pieces repeat the curves of the tables.",
+    "cover": "vijayawada/01-render.jpg",
+    "images": [
+      {
+        "src": "vijayawada/01-render.jpg",
+        "caption": "Café",
+        "type": "Render",
+        "alt": "Vijayawada Café - Café, render 1"
+      },
+      {
+        "src": "vijayawada/02-render.jpg",
+        "caption": "Café",
+        "type": "Render",
+        "alt": "Vijayawada Café - Café, render 2"
+      },
+      {
+        "src": "vijayawada/03-render.jpg",
+        "caption": "Café",
+        "type": "Render",
+        "alt": "Vijayawada Café - Café, render 3"
+      },
+      {
+        "src": "vijayawada/04-render.jpg",
+        "caption": "Café",
+        "type": "Render",
+        "alt": "Vijayawada Café - Café, render 4"
+      },
+      {
+        "src": "vijayawada/05-render.jpg",
+        "caption": "Café",
+        "type": "Render",
+        "alt": "Vijayawada Café - Café, render 5"
+      },
+      {
+        "src": "vijayawada/06-render.jpg",
+        "caption": "Café",
+        "type": "Render",
+        "alt": "Vijayawada Café - Café, render 6"
+      }
+    ]
+  }
+]
